@@ -4,7 +4,8 @@
   "description": "Export Obsidian vaults into versioned, queryable agent memories and developer knowledge RAG packs",
   "main": "src/index.ts",
   "scripts": {
-    "start": "ts-node src/index.ts"
+    "start": "ts-node src/index.ts",
+    "test": "vitest run"
   },
   "dependencies": {
     "@types/archiver": "^6.0.2",
@@ -19,7 +20,9 @@
   "devDependencies": {
     "@types/node": "^20.10.6",
     "@types/sql.js": "^1.4.11",
+    "markdownlint-cli": "^0.48.0",
     "ts-node": "^10.9.2",
-    "typescript": "^5.3.3"
+    "typescript": "^5.3.3",
+    "vitest": "^4.1.4"
   }
 }
