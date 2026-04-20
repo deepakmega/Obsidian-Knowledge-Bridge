@@ -1,0 +1,37 @@
+# Node.js/TypeScript
+node_modules/
+dist/
+*.js
+.tsbuildinfo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+venv/
+env/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Build outputs
+build/
+out/
+
+# Secrets/env
+.env
+.env.local
+.env.*.local
+
+# Database/cache
+*.db
+*.faiss
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
