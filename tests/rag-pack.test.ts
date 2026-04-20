@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeEach, afterEach } from 'vitest';
 import { buildRagPack, loadRagPack } from '../src/rag-pack';
 import { Chunk } from '../src/types';
-import { rm, writeFile } from 'fs/promises';
+import { rm, writeFile, mkdir } from 'fs/promises';
 import { join } from 'path';
 import { tmpdir } from 'os';
 
@@ -10,6 +10,7 @@ describe('rag-pack', () => {
 
   beforeEach(async () => {
     testDir = join(tmpdir(), `rag-pack-test-${Date.now()}-${Math.random().toString(36).slice(2)}`);
+    await mkdir(testDir, { recursive: true });
   });
 
   afterEach(async () => {
